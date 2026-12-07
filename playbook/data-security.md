@@ -66,36 +66,35 @@ These are actual lab screenshots from my tests. The images were cropped and iden
 
 The S3 listing shows files under `linux/`, `windows/`, and `onprem/`.
 
-![S3 listing for all three backup sources](m3_s3_three_sources.png)
+![S3 listing for all three backup sources](m3_s3_three_sources[1].png)
 
 ### Linux restore integrity check
 
 The original and restored `notice.txt` files produced matching SHA-256 hashes.
 
-![Linux original and restored files with matching SHA-256 hashes](m3_linux_matching_hashes.png)
+![Linux original and restored files with matching SHA-256 hashes](m3_linux_matching_hashes[1].png)
 
 ### Windows restore integrity check
 
 The original and restored Windows `notice.txt` files produced matching SHA-256 hashes.
 
-![Windows original and restored files with matching SHA-256 hashes](m3_windows_matching_hashes.png)
+![Windows original and restored files with matching SHA-256 hashes](m3_windows_matching_hashes[1].png)
 
 ### Linux automation — healthy and failed service
 
 The script reported PASS with exit 0 while nginx was active, and FAIL with exit 1 after nginx was stopped. I restarted the service afterward.
 
-![Linux automation PASS and exit 0](m3_linux_pass.png)
+![Linux automation PASS and exit 0](m3_linux_pass[1].png)
 
-![Linux automation FAIL and exit 1](m3_linux_fail.png)
+![Linux automation FAIL and exit 1](m3_linux_fail[1].png)
 
 ### Windows automation — healthy and failed service
 
 The script reported PASS with exit 0 while W3SVC was running, and FAIL with exit 1 after W3SVC was stopped. I restarted the service afterward.
 
-![Windows automation PASS and exit 0](m3_windows_pass.png)
+![Windows automation PASS and exit 0](m3_windows_pass[1].png)
 
-![Windows automation FAIL and exit 1](m3_windows_fail.png)
-
+![Windows automation FAIL and exit 1](m3_windows_fail[1].png)
 ## AI Use and Verification
 
 I used ChatGPT to help turn my Milestone 2 scripts into backup and health-check scripts. I asked it to add dated S3 backups, service and storage checks, and PASS or FAIL results with the correct exit statuses. I reviewed the commands I kept and checked that the scripts did not include stored AWS credentials, file-deletion commands, or unnecessary changes to the servers.
