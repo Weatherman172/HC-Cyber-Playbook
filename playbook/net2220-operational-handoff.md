@@ -119,7 +119,7 @@ An administrator is still responsible for approving changes, checking the origin
 
 ## Peer review and handoff
 
-I asked a classmate for feedback on the handoff, but **I did not receive peer feedback in time**. Because there was no response before the deadline, I did not make or claim any changes based on classmate feedback. The commands and outcomes described here were compared with the actual lab results. I cannot claim that another person completed a review.
+I asked a classmate for feedback on the handoff, but I did not receive peer feedback in time.
 
 ## Evidence
 
@@ -139,5 +139,3 @@ These are selected earlier Milestone 3 screenshots already published in the Play
 - [Milestone 1 – System Security](system-security.md)
 - [Milestone 2 – Connection Security](connection-security.md)
 - [Milestone 3 – Data Security](data-security.md)
-
-The existing [Organizational Security SOC playbook](organizational-security.md) covers separate Cisco coursework and is not replaced by this server-administration handoff.
