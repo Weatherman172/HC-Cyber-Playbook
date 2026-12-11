@@ -122,3 +122,14 @@ SOC analysts use evidence indexes, triage workflows, response plans, and handoff
 - [Connection Security – Network Traffic Analysis](connection-security.html)
 - [NIST SP 800-61 Rev. 3, Incident Response Recommendations (April 2025)](https://csrc.nist.gov/pubs/sp/800/61/r3/final)
 - Cisco Networking Academy, *SOC Essentials: Investigating with Splunk*, Mission Control investigation simulation (training content; original evidence retained privately).
+
+
+---
+
+## Separate NET 2220 Server Management artifact
+
+The NET 2220 Final operational handoff is a **separate class project** from the SOC investigation above. It documents the integrated Amazon Linux 2023 and Windows Server 2022 environment, role permissions, web/file services, AWS networking, S3 restore checks, and monitoring.
+
+[NET 2220 — Operational Handoff of an Integrated Windows and Linux Environment](net2220-operational-handoff.md)
+
+The NET 2220 handoff includes three previously sanitized, publicly available Milestone 3 evidence images. Original December 11 proof images remain in the private course record.
