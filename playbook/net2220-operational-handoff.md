@@ -7,7 +7,7 @@ permalink: /playbook/net2220-operational-handoff.html
 # Operational Handoff of an Integrated Windows and Linux Environment
 
 **Course:** NET 2220 – Server Management  
-**Knowledge area:** Organizational Security  
+**Focus:** Integrated server environment, operations, access controls, backup and recovery, and administrator handoff  
 **Project:** Windows Server 2022 and Amazon Linux 2023 on AWS EC2  
 **Evidence:** Milestones 1–3 and fresh retests completed December 11, 2026
 
